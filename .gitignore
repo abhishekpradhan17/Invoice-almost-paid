@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Database
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+
+# Generated test files
+backend/test_scanned_invoice.png
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
